@@ -19,6 +19,7 @@ EXAMPLE = (
 
 
 def build_entry() -> str:
+    """Combine the reusable slot formula with its filled example."""
     return f"FORMULA: '{SLOTS}' EXAMPLE: '{EXAMPLE}'"
 
 
